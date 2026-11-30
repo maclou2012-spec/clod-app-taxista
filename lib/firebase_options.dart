@@ -23,10 +23,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -64,5 +61,15 @@ class DefaultFirebaseOptions {
     messagingSenderId: '160857431021',
     projectId: 'clod-v2',
     storageBucket: 'clod-v2.firebasestorage.app',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyAQbDy14rAzC3Gp6jrc0z9tojksSvodb4E',
+    appId: '1:160857431021:ios:ccf6cfcf9ee06b8afa65e4',
+    messagingSenderId: '160857431021',
+    projectId: 'clod-v2',
+    storageBucket: 'clod-v2.firebasestorage.app',
+    iosClientId: '160857431021-8h87hkb8j8lnupl5c2uu9i057burj7ug.apps.googleusercontent.com',
+    iosBundleId: 'com.clod.taxiclod',
   );
 }
